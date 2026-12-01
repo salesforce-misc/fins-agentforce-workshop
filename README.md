@@ -74,6 +74,12 @@ For local execution, configure a default Dev Hub and install the Salesforce
 CLI plugin that provides `sf demoutil`. The recipe also uses Node.js, `jq`, and
 `curl`. Data Cloud provisioning runs when `sf data cloud provision` is available.
 
+After loading the workshop records and files into Salesforce CRM, the bootstrap
+applies the workshop Data Cloud definitions. It creates 14 CRM streams and their
+DLOs, applies the DMO mappings, and queues the initial refreshes. See the
+[Data Cloud setup guide](data-cloud/README.md) for the definitions and verification
+command.
+
 If your environment already exists, deploy the metadata to its authenticated
 alias:
 

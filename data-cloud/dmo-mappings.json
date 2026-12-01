@@ -1,0 +1,864 @@
+{
+  "dataSpace": "default",
+  "customDmos": [
+    {
+      "name": "FINS_Insurance_Policy_Payment",
+      "label": "Workshop Insurance Policy Payment",
+      "description": "Workshop CRM policy payments with their amounts, fees, and payment methods.",
+      "dataSpaceName": "default",
+      "category": "OTHER",
+      "fields": [
+        {
+          "name": "Id",
+          "label": "Payment ID",
+          "dataType": "Text",
+          "isPrimaryKey": true,
+          "isDynamicLookup": false
+        },
+        {
+          "name": "InsurancePolicyId",
+          "label": "Insurance Policy ID",
+          "dataType": "Text",
+          "isPrimaryKey": false,
+          "isDynamicLookup": false
+        },
+        {
+          "name": "PaymentAmount",
+          "label": "Payment Amount",
+          "dataType": "Currency",
+          "isPrimaryKey": false,
+          "isDynamicLookup": false
+        },
+        {
+          "name": "PaymentFee",
+          "label": "Payment Fee",
+          "dataType": "Currency",
+          "isPrimaryKey": false,
+          "isDynamicLookup": false
+        },
+        {
+          "name": "PaymentMethod",
+          "label": "Payment Method",
+          "dataType": "Text",
+          "isPrimaryKey": false,
+          "isDynamicLookup": false
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "crmObject": "Account",
+      "sourceEntityDeveloperName": "FINS_Account__dll",
+      "targetEntityDeveloperName": "ssot__Account__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AnnualRevenue__c",
+          "targetFieldDeveloperName": "ssot__AnnualRevenueAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Description__c",
+          "targetFieldDeveloperName": "ssot__Description__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Industry__c",
+          "targetFieldDeveloperName": "ssot__PrimaryIndustry__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Name__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "NumberOfEmployees__c",
+          "targetFieldDeveloperName": "ssot__EmployeeCount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "RecordTypeId__c",
+          "targetFieldDeveloperName": "ssot__RecordType__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Type__c",
+          "targetFieldDeveloperName": "ssot__AccountType__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "BillingCity",
+        "BillingCountry",
+        "BillingLatitude",
+        "BillingLongitude",
+        "BillingPostalCode",
+        "BillingState",
+        "BillingStreet",
+        "Fax",
+        "FirstName",
+        "IsPersonAccount",
+        "LastName",
+        "PersonBirthdate",
+        "PersonDoNotCall",
+        "PersonEmail",
+        "PersonHasOptedOutOfEmail",
+        "PersonHasOptedOutOfFax",
+        "PersonLeadSource",
+        "PersonMailingCity",
+        "PersonMailingCountry",
+        "PersonMailingLatitude",
+        "PersonMailingLongitude",
+        "PersonMailingPostalCode",
+        "PersonMailingState",
+        "PersonMailingStreet",
+        "PersonMobilePhone",
+        "PersonOtherCountry",
+        "PersonTitle",
+        "Phone",
+        "ShippingCity",
+        "ShippingCountry",
+        "ShippingPostalCode",
+        "ShippingState",
+        "ShippingStreet"
+      ]
+    },
+    {
+      "crmObject": "AccountContactRelation",
+      "sourceEntityDeveloperName": "FINS_AccountContactRelation__dll",
+      "targetEntityDeveloperName": "ssot__AccountContact__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AccountId__c",
+          "targetFieldDeveloperName": "ssot__AccountId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ContactId__c",
+          "targetFieldDeveloperName": "ssot__IndividualId__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "IsActive",
+        "IsDirect",
+        "Roles",
+        "StartDate"
+      ]
+    },
+    {
+      "crmObject": "Case",
+      "sourceEntityDeveloperName": "FINS_Case__dll",
+      "targetEntityDeveloperName": "ssot__Case__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AccountId__c",
+          "targetFieldDeveloperName": "ssot__AccountId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ContactId__c",
+          "targetFieldDeveloperName": "ssot__AccountContactId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Description__c",
+          "targetFieldDeveloperName": "ssot__Description__c"
+        },
+        {
+          "sourceFieldDeveloperName": "IsEscalated__c",
+          "targetFieldDeveloperName": "ssot__IsEscalated__c"
+        },
+        {
+          "sourceFieldDeveloperName": "IsVisibleInSelfService__c",
+          "targetFieldDeveloperName": "ssot__IsWebPortalVisible__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Origin__c",
+          "targetFieldDeveloperName": "ssot__Origin__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Priority__c",
+          "targetFieldDeveloperName": "ssot__CasePriorityId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Reason__c",
+          "targetFieldDeveloperName": "ssot__ReasonType__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Status__c",
+          "targetFieldDeveloperName": "ssot__CaseStatusId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Subject__c",
+          "targetFieldDeveloperName": "ssot__Subject__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Type__c",
+          "targetFieldDeveloperName": "ssot__CaseTypeId__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "IsSelfServiceClosed",
+        "IsStopped",
+        "SourceId"
+      ]
+    },
+    {
+      "crmObject": "Claim",
+      "sourceEntityDeveloperName": "FINS_Claim__dll",
+      "targetEntityDeveloperName": "ssot__Claim__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AccountId__c",
+          "targetFieldDeveloperName": "ssot__ClaimantId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ActualAmount__c",
+          "targetFieldDeveloperName": "ssot__BilledAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ApprovedAmount__c",
+          "targetFieldDeveloperName": "ssot__ApprovedAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AssessmentDate__c",
+          "targetFieldDeveloperName": "ssot__AssessmentDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ClaimReason__c",
+          "targetFieldDeveloperName": "ssot__ReasonText__c"
+        },
+        {
+          "sourceFieldDeveloperName": "FinalizedDate__c",
+          "targetFieldDeveloperName": "ssot__FinalizedDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "FnolChannel__c",
+          "targetFieldDeveloperName": "ssot__ChannelType__c"
+        },
+        {
+          "sourceFieldDeveloperName": "InitiationDate__c",
+          "targetFieldDeveloperName": "ssot__InitiationDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "LossType__c",
+          "targetFieldDeveloperName": "ssot__LossType__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Name__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PolicyNumberId__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Status__c",
+          "targetFieldDeveloperName": "ssot__StatusId__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "ClaimType",
+        "EstimatedAmount",
+        "IncidentSiteCity",
+        "IncidentSiteCountry",
+        "IncidentSitePostalCode",
+        "IncidentSiteState",
+        "IncidentSiteStreet",
+        "IsAuthoritiesNotified",
+        "IsDrivable",
+        "IsInhabitable",
+        "Severity"
+      ]
+    },
+    {
+      "crmObject": "Contact",
+      "sourceEntityDeveloperName": "FINS_Contact__dll",
+      "targetEntityDeveloperName": "ssot__AccountContact__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AccountId__c",
+          "targetFieldDeveloperName": "ssot__AccountId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Description__c",
+          "targetFieldDeveloperName": "ssot__ContactNote__c"
+        },
+        {
+          "sourceFieldDeveloperName": "FirstName__c",
+          "targetFieldDeveloperName": "ssot__FirstName__c"
+        },
+        {
+          "sourceFieldDeveloperName": "LastName__c",
+          "targetFieldDeveloperName": "ssot__LastName__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Title__c",
+          "targetFieldDeveloperName": "ssot__Title__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "CanAllowPortalSelfReg",
+        "DoNotCall",
+        "Email",
+        "Fax",
+        "HasOptedOutOfEmail",
+        "HasOptedOutOfFax",
+        "LeadSource",
+        "MailingCity",
+        "MailingCountry",
+        "MailingLatitude",
+        "MailingLongitude",
+        "MailingPostalCode",
+        "MailingState",
+        "MailingStreet",
+        "MobilePhone",
+        "OtherCountry",
+        "Phone"
+      ]
+    },
+    {
+      "crmObject": "Contact",
+      "sourceEntityDeveloperName": "FINS_Contact__dll",
+      "targetEntityDeveloperName": "ssot__Individual__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Birthdate__c",
+          "targetFieldDeveloperName": "ssot__BirthDate__c"
+        },
+        {
+          "sourceFieldDeveloperName": "FirstName__c",
+          "targetFieldDeveloperName": "ssot__FirstName__c"
+        },
+        {
+          "sourceFieldDeveloperName": "LastName__c",
+          "targetFieldDeveloperName": "ssot__LastName__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "CanAllowPortalSelfReg",
+        "DoNotCall",
+        "Email",
+        "Fax",
+        "HasOptedOutOfEmail",
+        "HasOptedOutOfFax",
+        "LeadSource",
+        "MailingCity",
+        "MailingCountry",
+        "MailingLatitude",
+        "MailingLongitude",
+        "MailingPostalCode",
+        "MailingState",
+        "MailingStreet",
+        "MobilePhone",
+        "OtherCountry",
+        "Phone"
+      ]
+    },
+    {
+      "crmObject": "FinancialGoal",
+      "sourceEntityDeveloperName": "FINS_FinancialGoal__dll",
+      "targetEntityDeveloperName": "ssot__FinancialGoal__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ActualAmount__c",
+          "targetFieldDeveloperName": "ssot__ActualValueAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Name__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Priority__c",
+          "targetFieldDeveloperName": "ssot__FinancialGoalPriority__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Status__c",
+          "targetFieldDeveloperName": "ssot__FinancialGoalStatus__c"
+        },
+        {
+          "sourceFieldDeveloperName": "TargetAmount__c",
+          "targetFieldDeveloperName": "ssot__TargetValueAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "TargetDate__c",
+          "targetFieldDeveloperName": "ssot__TargetDate__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Type__c",
+          "targetFieldDeveloperName": "ssot__FinancialGoalType__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "StartDate"
+      ]
+    },
+    {
+      "crmObject": "FinancialGoalParty",
+      "sourceEntityDeveloperName": "FINS_FinancialGoalParty__dll",
+      "targetEntityDeveloperName": "ssot__FinancialGoalParty__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AccountId__c",
+          "targetFieldDeveloperName": "ssot__PartyId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "FinancialGoalId__c",
+          "targetFieldDeveloperName": "ssot__FinancialGoalId__c"
+        }
+      ],
+      "lakeOnlyFields": []
+    },
+    {
+      "crmObject": "InsurancePolicy",
+      "sourceEntityDeveloperName": "FINS_InsurancePolicy__dll",
+      "targetEntityDeveloperName": "ssot__InsurancePolicy__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "EffectiveDate__c",
+          "targetFieldDeveloperName": "ssot__EffectiveDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ExpirationDate__c",
+          "targetFieldDeveloperName": "ssot__ExpirationDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "GrossWrittenPremium__c",
+          "targetFieldDeveloperName": "ssot__GrossWrittenPremiumAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Name__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyNumber__c"
+        },
+        {
+          "sourceFieldDeveloperName": "NameInsuredId__c",
+          "targetFieldDeveloperName": "ssot__PrimaryInsuredId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PolicyDescription__c",
+          "targetFieldDeveloperName": "ssot__Description__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PolicyName__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PolicyTerm__c",
+          "targetFieldDeveloperName": "ssot__FinancialPolicyTerm__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PolicyType__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyType__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PremiumAmount__c",
+          "targetFieldDeveloperName": "ssot__PremiumAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PremiumFrequency__c",
+          "targetFieldDeveloperName": "ssot__PremiumFrequency__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PreviousPremium__c",
+          "targetFieldDeveloperName": "ssot__PreviousPremiumAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "RenewalDate__c",
+          "targetFieldDeveloperName": "ssot__NextRenewalDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "SaleDate__c",
+          "targetFieldDeveloperName": "ssot__SaleDateTime__c"
+        },
+        {
+          "sourceFieldDeveloperName": "StandardFeeAmount__c",
+          "targetFieldDeveloperName": "ssot__StandardFeeAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "StandardTaxAmount__c",
+          "targetFieldDeveloperName": "ssot__StandardTaxAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Status__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyStatus__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Substatus__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicySubStatus__c"
+        },
+        {
+          "sourceFieldDeveloperName": "TaxesSurcharges__c",
+          "targetFieldDeveloperName": "ssot__TaxesSurchargesAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "TermFeeAmount__c",
+          "targetFieldDeveloperName": "ssot__TermFeeAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "TermPremiumAmount__c",
+          "targetFieldDeveloperName": "ssot__TermPremiumAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "UniversalPolicyNumber__c",
+          "targetFieldDeveloperName": "ssot__UniversalPolicyIdentifier__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "HasAnyAutoCoverage",
+        "IsLoanEligibile",
+        "IsPolicyEditLocked",
+        "IsRenewedPolicy",
+        "PaidToDate",
+        "PaymentDueDate",
+        "Payment_Method__c",
+        "ServicingOfficeCountry",
+        "StandardPremiumAmount",
+        "TermTaxAmount"
+      ]
+    },
+    {
+      "crmObject": "InsurancePolicyAsset",
+      "sourceEntityDeveloperName": "FINS_InsurancePolicyAsset__dll",
+      "targetEntityDeveloperName": "ssot__InsurancePolicyAsset__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AssetName__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "InsurancePolicyId__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyId__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "IsActive"
+      ]
+    },
+    {
+      "crmObject": "InsurancePolicyCoverage",
+      "sourceEntityDeveloperName": "FINS_InsurancePolicyCoverage__dll",
+      "targetEntityDeveloperName": "ssot__InsurancePolicyCoverage__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Category__c",
+          "targetFieldDeveloperName": "ssot__CoverageCategory__c"
+        },
+        {
+          "sourceFieldDeveloperName": "CategoryGroup__c",
+          "targetFieldDeveloperName": "ssot__CoverageCategoryGroup__c"
+        },
+        {
+          "sourceFieldDeveloperName": "CoverageName__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DeductibleAmount__c",
+          "targetFieldDeveloperName": "ssot__DeductibleAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "InsurancePolicyId__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "LimitAmount__c",
+          "targetFieldDeveloperName": "ssot__LimitAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PremiumAmount__c",
+          "targetFieldDeveloperName": "ssot__PremiumAmount__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "CategoryGroupType"
+      ]
+    },
+    {
+      "crmObject": "InsurancePolicyParticipant",
+      "sourceEntityDeveloperName": "FINS_InsurancePolicyParticipant__dll",
+      "targetEntityDeveloperName": "ssot__InsurancePolicyParticipant__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "InsurancePolicyId__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "PrimaryParticipantContactId__c",
+          "targetFieldDeveloperName": "ssot__ParticipantId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Role__c",
+          "targetFieldDeveloperName": "ssot__InsurancePolicyParticipantRole__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "IsActiveParticipant",
+        "IsMinorBeneficiary",
+        "PrimaryParticipantAccountId",
+        "RelationshipToInsured"
+      ]
+    },
+    {
+      "crmObject": "Insurance_Policy_Payment__c",
+      "sourceEntityDeveloperName": "FINS_Insurance_Policy_Payment_c__dll",
+      "targetEntityDeveloperName": "FINS_Insurance_Policy_Payment__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "DataSource__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "DataSourceObject__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Insurance_Policy_c__c",
+          "targetFieldDeveloperName": "InsurancePolicyId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Payment_Amount_c__c",
+          "targetFieldDeveloperName": "PaymentAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Fee_c__c",
+          "targetFieldDeveloperName": "PaymentFee__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Payment_Method_c__c",
+          "targetFieldDeveloperName": "PaymentMethod__c"
+        }
+      ],
+      "lakeOnlyFields": []
+    },
+    {
+      "crmObject": "Lead",
+      "sourceEntityDeveloperName": "FINS_Lead__dll",
+      "targetEntityDeveloperName": "ssot__Lead__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Company__c",
+          "targetFieldDeveloperName": "ssot__CompanyName__c"
+        },
+        {
+          "sourceFieldDeveloperName": "IsConverted__c",
+          "targetFieldDeveloperName": "ssot__IsConverted__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Status__c",
+          "targetFieldDeveloperName": "ssot__LeadStatusId__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "Email",
+        "FirstName",
+        "IsUnreadByOwner",
+        "LastName",
+        "Phone"
+      ]
+    },
+    {
+      "crmObject": "Opportunity",
+      "sourceEntityDeveloperName": "FINS_Opportunity__dll",
+      "targetEntityDeveloperName": "ssot__Opportunity__dlm",
+      "fieldMapping": [
+        {
+          "sourceFieldDeveloperName": "Id__c",
+          "targetFieldDeveloperName": "ssot__Id__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSource__c",
+          "targetFieldDeveloperName": "ssot__DataSourceId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "DataSourceObject__c",
+          "targetFieldDeveloperName": "ssot__DataSourceObjectId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "AccountId__c",
+          "targetFieldDeveloperName": "ssot__CustomerAccountId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Amount__c",
+          "targetFieldDeveloperName": "ssot__TotalAmount__c"
+        },
+        {
+          "sourceFieldDeveloperName": "CloseDate__c",
+          "targetFieldDeveloperName": "ssot__CloseDate__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Description__c",
+          "targetFieldDeveloperName": "ssot__Description__c"
+        },
+        {
+          "sourceFieldDeveloperName": "ForecastCategoryName__c",
+          "targetFieldDeveloperName": "ssot__OpportunityForecastCategoryName__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Name__c",
+          "targetFieldDeveloperName": "ssot__Name__c"
+        },
+        {
+          "sourceFieldDeveloperName": "StageName__c",
+          "targetFieldDeveloperName": "ssot__OpportunityStageId__c"
+        },
+        {
+          "sourceFieldDeveloperName": "Type__c",
+          "targetFieldDeveloperName": "ssot__OpportunityTypeId__c"
+        }
+      ],
+      "lakeOnlyFields": [
+        "Probability"
+      ]
+    }
+  ]
+}
